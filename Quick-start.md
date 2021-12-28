@@ -7,7 +7,7 @@ The OpString library is build around the OpString and the OpStringMut structs. T
 
 To begin, create an OpString struct around the `String` or `&str` that you would like to wrap. For this tutorial, we wrap around `s`:
 ```rust
-let s   = "Hello, world!";
+let s = "Hello, world!";
 
 // Create the OpString from s
 let ops = OpString::new(&s);
