@@ -7,7 +7,7 @@ The OpString library is build around the OpString and the OpStringMut structs. T
 
 To begin, create an OpString struct around the `String` or `&str` that you would like to wrap. For this tutorial, we wrap around `s`:
 ```rust
-let s = "Hello, world!";
+let s = "xÿz";
 
 // Create the OpString from s
 let ops = OpString::new(&s);
@@ -21,6 +21,11 @@ for i in 0..ops.len() {
     // We can simply index the OpString to get the character
     println!("Character {}: {}", i, ops[i]);
 }
+
+// Prints:
+// x
+// ÿ  <- without OpString, this would have been split into two characters!
+// z
 ```
 Beware that the index operator will `panic!` if you pass an index that is out-of-bounds, so always make sure that your indices cannot grow too large.
 
