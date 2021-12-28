@@ -1,7 +1,10 @@
 One of the two main classes in the OpString library is the OpString struct. It is basically the main thing that the library adds.
 
 ## Signature
-The signature for the OpString struct is: `OpString<'a>`. Here `'a` is the lifetime parameter for the struct. Since it borrows the parent string instead of copying it, its lifetime is the one that should be passed. That means that, as long as you're using the OpString, **you should not change the parent string**, or the OpString will go out-of-sync and display incorrect results.
+```rust
+OpString<'a>
+```
+Here `'a` is the lifetime parameter for the struct. Since it borrows the parent string instead of copying it, its lifetime is the one that should be passed. That means that, as long as you're using the OpString, **you should not change the parent string**, or the OpString will go out-of-sync and display incorrect results.
 
 ## Methods
 ### Static methods
