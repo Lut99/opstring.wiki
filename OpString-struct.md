@@ -1,0 +1,1 @@
+One of the two main classes in the OpString library is the OpString struct.
