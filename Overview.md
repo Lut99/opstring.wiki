@@ -19,5 +19,8 @@ This is one of the two iterators for the OpString. This version returns a only t
 
 See its [page](https://github.com/Lut99/opstring/wiki/OpStringCharIter-struct) for more information.
 
+## Macros
+The OpString library does not provide any macros.
+
 ## Functions
 There are no separate functions provided by the OpString library.
